@@ -1,0 +1,136 @@
+:root {
+  --accent-color: #7f2020;
+  --light-color: #f6f3eb;
+  --green-color: #869b7e;
+  --basic-color: #c9caac;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  background-color: var(--basic-color);
+  min-block-size: 100vh;
+  font-family: "Raleway";
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+h1,
+h2,
+h3,
+.input {
+  font-family: "Raleway";
+  font-weight: normal;
+  font-size: 16px;
+}
+
+.content {
+  margin-inline: auto;
+  margin-block: auto;
+  background-color: var(--green-color);
+  inline-size: 50%;
+  max-inline-size: 600px;
+  min-inline-size: 350px;
+  border-radius: 20px;
+  padding: 30px 40px;
+  max-block-size: 750px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.input {
+  inline-size: 100%;
+  border-radius: 10px;
+  border: solid 2px var(--accent-color);
+  padding: 10px 15px;
+  background-color: var(--basic-color);
+}
+
+.input::placeholder {
+  color: var(--accent-color);
+}
+
+.submit__button {
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 10px;
+  padding: 8px;
+  color: var(--basic-color);
+  transition: background-color 0.3s ease;
+}
+
+.submit__button:hover {
+  background-color: var(--basic-color);
+  color: var(--accent-color);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.tasks__section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title__section {
+  color: var(--accent-color);
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: start;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--basic-color);
+  padding: 15px;
+  border-radius: 10px;
+  color: var(--accent-color);
+}
+
+.task-buttons__container {
+  display: flex;
+  gap: 20px;
+}
+
+.button-task {
+  background-color: transparent;
+  border: none;
+  color: inherit;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.button-task:hover {
+  background-color: var(--accent-color);
+  color: var(--basic-color);
+}
+
+.task-complited__section .task-name {
+  text-decoration: line-through;
+}
